@@ -1,0 +1,1 @@
+This section defines patterns commonly found throughout the application

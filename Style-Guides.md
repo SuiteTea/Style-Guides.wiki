@@ -7,7 +7,8 @@ The following style guides have been adapted from various industry leaders. When
 * [PHP](https://github.com/SuiteTea/Style-Guides/wiki/Style-Guide:-PHP)
 
 #### References
-- [HTML/CSS Style Guide (Google)](http://google-styleguide.googlecode.com/svn/trunk/htmlcssguide.xml)
-- [HTML/CSS Style Guide (Github)](http://primercss.io/guidelines/#general-formatting)
-- [Javascript (Google)](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml)
-- [PHP (PHP Framework Interop Group)](http://www.php-fig.org/psr/2)
+* HTML/CSS
+  * [Google)](http://google-styleguide.googlecode.com/svn/trunk/htmlcssguide.xml)
+  * [Github](http://primercss.io/guidelines/#general-formatting)
+* [Javascript (Google)](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml)
+* [PHP (PHP Framework Interop Group)](http://www.php-fig.org/psr/2)

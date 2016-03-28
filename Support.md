@@ -1,0 +1,1 @@
+This section details the application support structure

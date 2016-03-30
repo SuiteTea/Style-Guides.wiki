@@ -1,5 +1,3 @@
-# Guidlines
-
 * Each email needs to be answered within the hour it was received.
 
 * When answering emails, please be courteous and helpful to the user. The goal is to provide each user with a positive experience.
@@ -12,7 +10,7 @@
 
 * Responses should be thorough, but not complicated. Simple, polite wording should be used. Use concise instructions. Always check your spelling and grammar. 
 
-* Saved replies can be used for emails that are reoccuring, but should be personalized to avoid sounding fake. Always thank them for their email. 
+* Saved replies can be used for emails that are reoccurring, but should be personalized to avoid sounding fake. Always thank them for their email. 
 
 * A lot of answers can be found in our support documents, found at within our [Help Scout documents](http://harbork12.helpscoutdocs.com/). We have support documents for:
  * SLO - Student Learning Objectives

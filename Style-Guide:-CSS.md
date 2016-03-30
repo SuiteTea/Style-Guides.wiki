@@ -1,5 +1,5 @@
 ### CSS Style Rules
-**CSS Validity**
+#####CSS Validity
 Use valid CSS where possible.
 Unless dealing with CSS validator bugs or requiring proprietary syntax, use valid CSS code.
 

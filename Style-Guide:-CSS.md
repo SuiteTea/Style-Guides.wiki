@@ -32,3 +32,110 @@ Using functional or generic names reduces the probability of unnecessary documen
     /* Recommended: generic */
     .aux {}
     .alt {}
+
+####Class Name Style
+
+Use class names that are as short as possible but as long as necessary.
+Try to convey what an ID or class is about while being as brief as possible.
+
+Using class names this way contributes to acceptable levels of understandability and code efficiency.
+
+    /* Not recommended */
+    .navigation {}
+    .atr {}
+
+    /* Recommended */
+    .nav {}
+    .author {}
+
+####Type Selectors
+
+Avoid qualifying class names with type selectors.
+Unless necessary (for example with helper classes), do not use element names in conjunction with classes.
+
+Avoiding unnecessary ancestor selectors is useful for performance reasons.
+
+    /* Not recommended */
+    ul.example {}
+    div.error {}
+
+    /* Recommended */
+    .example {}
+    .error {}
+
+####Shorthand Properties
+
+Use shorthand properties where possible.
+CSS offers a variety of shorthand properties (like font) that should be used whenever possible, even in cases where only one value is explicitly set.
+
+Using shorthand properties is useful for code efficiency and understandability.
+
+    /* Not recommended */
+    border-top-style: none;
+    font-family: palatino, georgia, serif;
+    font-size: 100%;
+    line-height: 1.6;
+    padding-bottom: 2em;
+    padding-left: 1em;
+    padding-right: 1em;
+    padding-top: 0;
+
+    /* Recommended */
+    border-top: 0;
+    font: 100%/1.6 palatino, georgia, serif;
+    padding: 0 1em 2em;
+
+####0 and Units
+
+Omit unit specification after “0” values.
+Do not use units after 0 values unless they are required.
+
+    margin: 0;
+    padding: 0;
+
+####Leading 0s
+
+Omit leading “0”s in values.
+Do not use put 0s in front of values or lengths between -1 and 1.
+
+    font-size: .8em;
+
+####Hexadecimal Notation
+
+Use 3 character hexadecimal notation where possible.
+For color values that permit it, 3 character hexadecimal notation is shorter and more succinct.
+
+    /* Not recommended */
+    color: #eebbcc;
+
+    /* Recommended */
+    color: #ebc;
+
+####Prefixes
+
+Prefix selectors with an application-specific prefix (optional).
+In large projects as well as for code that gets embedded in other projects or on external sites use prefixes (as namespaces) for ID and class names. Use short, unique identifiers followed by a dash.
+
+Using namespaces helps preventing naming conflicts and can make maintenance easier, for example in search and replace operations.
+
+    .adw-help {} /* AdWords */
+    .maia-note {} /* Maia */
+
+####Class Name Delimiters
+
+Separate words in class names by a hyphen.
+Do not concatenate words and abbreviations in selectors by any characters (including none at all) other than hyphens, in order to improve understanding and scannability.
+
+    /* Not recommended: does not separate the words “demo” and “image” */
+    .demoimage {}
+
+    /* Not recommended: uses underscore instead of hyphen */
+    .error_status {}
+    /* Recommended */
+    .video {}
+    .ads-sample {}
+
+####Hacks
+
+Avoid user agent detection as well as CSS “hacks”—try a different approach first.
+It’s tempting to address styling differences over user agent detection or special CSS filters, workarounds, and hacks. Both approaches should be considered last resort in order to achieve and maintain an efficient and manageable code base. Put another way, giving detection and hacks a free pass will hurt projects in the long run as projects tend to take the way of least resistance. That is, allowing and making it easy to use detection and hacks means using detection and hacks more frequently—and more frequently is too frequently.

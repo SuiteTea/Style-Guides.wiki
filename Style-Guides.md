@@ -6,6 +6,12 @@ The following style guides have been adapted from various industry leaders. When
 * [JS](https://github.com/SuiteTea/Style-Guides/wiki/Style-Guide:-Javascript)
 * [PHP](https://github.com/SuiteTea/Style-Guides/wiki/Style-Guide:-PHP)
 
+### Configure PhpStorm for PHP-FIG Standards
+1. Within PhpStorm enter the preferences pane `command ,`
+2. Select `Editor->CodeStyle->PHP`
+3. In the top right corner, there is a link labeled `Set From...`, Click it
+4. Under `Predefined Style`, select `PSR1/PSR2`
+
 #### References
 * HTML/CSS
   * [Google)](http://google-styleguide.googlecode.com/svn/trunk/htmlcssguide.xml)

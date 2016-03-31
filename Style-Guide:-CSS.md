@@ -141,3 +141,140 @@ Avoid user agent detection as well as CSS “hacks”—try a different approach
 It’s tempting to address styling differences over user agent detection or special CSS filters, workarounds, and hacks. Both approaches should be considered last resort in order to achieve and maintain an efficient and manageable code base. Put another way, giving detection and hacks a free pass will hurt projects in the long run as projects tend to take the way of least resistance. That is, allowing and making it easy to use detection and hacks means using detection and hacks more frequently—and more frequently is too frequently.
 
 ### CSS Formatting Rules
+#####Declaration Order
+
+Alphabetize declarations.
+Put declarations in alphabetical order in order to achieve consistent code in a way that is easy to remember and maintain.
+
+Ignore vendor-specific prefixes for sorting purposes. However, multiple vendor-specific prefixes for a certain CSS property should be kept sorted (e.g. -moz prefix comes before -webkit).
+
+    background: fuchsia;
+    border: 1px solid;
+    -moz-border-radius: 4px;
+    -webkit-border-radius: 4px;
+    border-radius: 4px;
+    color: black;
+    text-align: center;
+    text-indent: 2em;
+
+#####Block Content Indentation
+
+Indent all block content.
+Indent all block content, that is rules within rules as well as declarations, so to reflect hierarchy and improve understanding.
+
+    @media screen, projection {
+
+      html {
+        background: #fff;
+        color: #444;
+      }
+
+    }
+
+#####Declaration Stops
+
+Use a semicolon after every declaration.
+End every declaration with a semicolon for consistency and extensibility reasons.
+
+    /* Not recommended */
+    .test {
+      display: block;
+      height: 100px
+    }
+
+    /* Recommended */
+    .test {
+      display: block;
+      height: 100px;
+    }
+
+#####Property Name Stops
+
+Use a space after a property name’s colon.
+Always use a single space between property and value (but no space between property and colon) for consistency reasons.
+
+    /* Not recommended */
+    h3 {
+      font-weight:bold;
+    }
+
+    /* Recommended */
+    h3 {
+      font-weight: bold;
+    }
+
+#####Declaration Block Separation
+
+Use a space between the last selector and the declaration block.
+Always use a single space between the last selector and the opening brace that begins the declaration block.
+
+The opening brace should be on the same line as the last selector in a given rule.
+
+    /* Not recommended: missing space */
+    .video{
+      margin-top: 1em;
+    }
+
+    /* Not recommended: unnecessary line break */
+    .video
+    {
+      margin-top: 1em;
+    }
+
+    /* Recommended */
+    .video {
+      margin-top: 1em;
+    }
+
+#####Selector and Declaration Separation
+
+Separate selectors and declarations by new lines.
+Always start a new line for each selector and declaration.
+
+    /* Not recommended */
+    a:focus, a:active {
+      position: relative; top: 1px;
+    }
+
+    /* Recommended */
+    h1,
+    h2,
+    h3 {
+      font-weight: normal;
+      line-height: 1.2;
+    }
+
+#####Rule Separation
+
+Separate rules by new lines.
+Always put a blank line (two line breaks) between rules.
+
+    html {
+      background: #fff;
+    }
+
+    body {
+      margin: auto;
+      width: 50%;
+    }
+
+#####CSS Quotation Marks
+
+Use single quotation marks for attribute selectors and property values.
+Use single ('') rather than double ("") quotation marks for attribute selectors or property values. Do not use quotation marks in URI values (url()).
+
+Exception: If you do need to use the @charset rule, use double quotation marks—single quotation marks are not permitted.
+
+    /* Not recommended */
+    @import url("//www.google.com/css/maia.css");
+
+    html {
+      font-family: "open sans", arial, sans-serif;
+    }
+
+    /* Recommended */
+    @import url(//www.google.com/css/maia.css);
+
+    html {
+      font-family: 'open sans', arial, sans-serif;
+    }

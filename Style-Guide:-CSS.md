@@ -378,8 +378,6 @@ There is no penalty to splitting into many small files. Do it as much as feels g
 #####Locally, Compile with Source Maps
 In development, it probably doesn't matter which format you compile your Sass in (e.g. expanded, compressed, etc) locally as long as you are producing source maps.
 
-It's a flag when you compile Sass:
-
     $ sass sass/screen.scss:stylesheets/screen.css --sourcemap
 
 #####In Deployment, Compile Compressed

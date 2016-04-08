@@ -397,11 +397,15 @@ Except perhaps white and black. Chances are a color isn't one-off, and even if y
 #####Nest and Name Your Media Queries
 The ability to nest media queries in Sass means 1) you don't have to re-write the selector somewhere else which can be error prone 2) the rules that you are overriding are very clear and obvious, which is usually not the case when they are at the bottom of your CSS or in a different file.
 
+Media Queries using @media or @include should be the last set of styles for each particular element.
+
     .sidebar {
-      float: right;
-      width: 33.33%;
+        @extend %module;
+        @include transition(all 0.3s ease-out);  
+        width: 100%;
           
-      @media #{$medium-only} {
-          width: 25%;
-      }
+        @include breakpoint(medium) {
+            float: right;          
+            width: 33.33%;
+        }
     }

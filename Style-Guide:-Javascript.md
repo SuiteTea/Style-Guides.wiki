@@ -24,17 +24,22 @@ var whereToGetTacos = 'Taco Bell'; // string
 
 
 ```js
-getTacos ()
+function helloTaco () 
+{
+    console.log('Hello Taco');
+}
+
+function getTacos ()
 {
     return $.get('tacos', function(data) {
         console.log('How many tacos have been eaten ' + data.tacos.length);
     });
 }
 
-postTacos (id)
+function postTacos (id)
 {
-    return $.post('tacos/' + id, function(data) {
-        console.log(data.firstName + ' has eaten ' + data.tacos.length + ' tacos.');
+    return $.post('tacos', function(data) {
+        console.log(data);
     });
 }
 ```

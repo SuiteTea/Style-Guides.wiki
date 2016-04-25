@@ -22,7 +22,6 @@ var whereToGetTacos = 'Taco Bell'; // string
 
 **Methods** should be defined using camelCase and descriptive and if at all possible named accordingly to the action that is taking place.
 
-
 ```js
 function helloTaco () 
 {
@@ -41,5 +40,26 @@ function postTacos (id)
     return $.post('tacos', function(data) {
         console.log(data);
     });
+}
+```
+
+**Objects** should be defined using UpperCamelCase (PascalCase) and descriptive. This is the same if using classes with [Babel](https://babeljs.io/docs/learn-es2015/#classes)
+
+```js
+TacoService
+{
+    getTacos ()
+    {
+        return $.get('tacos', function(data) {
+            console.log('How many tacos have been eaten ' + data.tacos.length);
+        });
+    },
+
+    postTacos (id)
+    {
+        return $.post('tacos', function(data) {
+            console.log(data);
+        });
+    }
 }
 ```

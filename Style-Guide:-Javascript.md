@@ -7,9 +7,11 @@ This [JavaScript Guideline](https://github.com/SuiteTea/Style-Guides/wiki/Style-
 ## Formatting
 
 **Indentation**
+
 Code must use 4 spaces for indentation, not tabs. You can usually setup tabbed indentation to use 4 spaces instead of tabs. Here is some help for [PHPStorm](https://www.jetbrains.com/help/phpstorm/2016.1/changing-indentation.html#1)
 
 **Files**
+
 * Lines **must** use the Unix LF (linefeed) line ending.
 * All .js files MUST end with a single blank line.
 

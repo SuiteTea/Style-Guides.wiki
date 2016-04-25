@@ -15,7 +15,26 @@ const TACOS = 20;
 **Variables** should be defined using camelCase and descriptive.
 
 ```js
-var howManyTacos = 50;
-var doYouLikeTacos = true;
-var whereToGetTacos = 'Taco Bell';
+var howManyTacos = 50; // integer
+var doYouLikeTacos = true; // boolean
+var whereToGetTacos = 'Taco Bell'; // string
+```
+
+**Methods** should be defined using camelCase and descriptive and if at all possible named accordingly to the action that is taking place.
+
+
+```js
+getTacos ()
+{
+    return $.get('tacos', function(data) {
+        console.log('How many tacos have been eaten ' + data.tacos.length);
+    });
+}
+
+postTacos (id)
+{
+    return $.post('tacos/' + id, function(data) {
+        console.log(data.firstName + ' has eaten ' + data.tacos.length + ' tacos.');
+    });
+}
 ```

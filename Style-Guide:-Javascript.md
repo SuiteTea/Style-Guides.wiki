@@ -8,12 +8,23 @@ This [JavaScript Guideline](https://github.com/SuiteTea/Style-Guides/wiki/Style-
 
 **Indentation**
 
-Code must use 4 spaces for indentation, not tabs. You can usually setup tabbed indentation to use 4 spaces instead of tabs. Here is some help for [PHPStorm](https://www.jetbrains.com/help/phpstorm/2016.1/changing-indentation.html#1)
+Code must use 4 spaces for indentation, not tabs. You can usually setup tabbed indentation to use 4 spaces instead of tabs. Here is some help for [PHPStorm](https://www.jetbrains.com/help/phpstorm/2016.1/changing-indentation.html#1).
 
 **Files**
 
 * Lines **must** use the Unix LF (linefeed) line ending.
-* All .js files MUST end with a single blank line.
+* All .js files **must** end with a single blank line.
+
+**Lines**
+
+* Lines ***should*** stick to a maximum length of 80 characters; lines exceeding this maximum should be split into multiple subsequent lines of the same maximum length.
+* No trailing whitespace at the end of non-blank lines.
+* Blank lines may be added to improve readability and to indicate related blocks of code.
+
+**File Names**
+
+* Standard PHP filenames should be lowercase and use hyphens to separate words`some-awesome-file.js`
+* JavaScript filenames should match their Object names: `TacoService.js`
 
 ## Naming Conventions
 

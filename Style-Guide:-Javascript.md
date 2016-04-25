@@ -6,22 +6,22 @@ This [JavaScript Guideline](https://github.com/SuiteTea/Style-Guides/wiki/Style-
 
 ## Formatting
 
-**Indentation**
+### Indentation
 
 Code must use 4 spaces for indentation, not tabs. You can usually setup tabbed indentation to use 4 spaces instead of tabs. Here is some help for [PHPStorm](https://www.jetbrains.com/help/phpstorm/2016.1/changing-indentation.html#1).
 
-**Files**
+### Files
 
 * Lines **must** use the Unix LF (linefeed) line ending.
 * All .js files **must** end with a single blank line.
 
-**Lines**
+### Lines
 
 * Lines **should** stick to a maximum length of 80 characters; lines exceeding this maximum should be split into multiple subsequent lines of the same maximum length.
 * No trailing whitespace at the end of non-blank lines.
 * Blank lines may be added to improve readability and to indicate related blocks of code.
 
-**File Names**
+### File Names
 
 JavaScript filenames should match their object names and contain the type of object it is. For instance, if you have a `TacoService` object you would name it such as `TacoService.js`. 
 
@@ -29,7 +29,7 @@ Same would go for controllers, components, directives and filters etc. So, a `Ta
 
 ## Naming Conventions
 
-**Constants** 
+### Constants
 
 Constants should be capitalized and defined as a constant.
 
@@ -37,7 +37,7 @@ Constants should be capitalized and defined as a constant.
 const TACOS = 20;
 ```
 
-**Variables** 
+### Variables
 
 Variables should be defined using camelCase and descriptive.
 
@@ -47,7 +47,7 @@ var doYouLikeTacos = true; // boolean
 var whereToGetTacos = 'Taco Bell'; // string
 ```
 
-**Strings**
+### Strings
 
 * Single-quotes (') are preferred to double-quotes (").
 * String concatenation **must** have a space before and after each concatenating operator.
@@ -57,7 +57,7 @@ var person = 'Bob Barker';
 var message = person + ' loves tacos.';
 ```
 
-**Functions/Methods** 
+### Functions/Methods
 
 Functions and methods should be defined using camelCase and descriptive and if at all possible named accordingly to the action that is taking place.
 
@@ -82,7 +82,7 @@ function postTacos (id)
 }
 ```
 
-**Objects** 
+### Objects
 
 Objects should be defined using UpperCamelCase (PascalCase) and descriptive. This is the same if using classes with [Babel](https://babeljs.io/docs/learn-es2015/#classes).
 
@@ -105,7 +105,7 @@ TacoService
 }
 ```
 
-**Comments and DocBlocks**
+### Comments/DocBlocks
 
 _"Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live." - John Woods_
 
@@ -118,4 +118,3 @@ All code **must** be documented using comments for standard JavaScript code and 
  *
  */
 ```
-

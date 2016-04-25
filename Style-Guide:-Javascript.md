@@ -43,6 +43,16 @@ var doYouLikeTacos = true; // boolean
 var whereToGetTacos = 'Taco Bell'; // string
 ```
 
+### Strings
+
+* Single-quotes (') are preferred to double-quotes (").
+* String concatenation **must** have a space before and after each concatenating operator.
+
+```js
+var person = 'Bob Barker';
+var message = person + ' loves tacos.';
+```
+
 **Methods** should be defined using camelCase and descriptive and if at all possible named accordingly to the action that is taking place.
 
 ```js

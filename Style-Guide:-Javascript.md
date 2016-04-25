@@ -29,13 +29,17 @@ Same would go for controllers, components, directives and filters etc. So, a `Ta
 
 ## Naming Conventions
 
-**Constants** should be capitalized and defined as a constant
+**Constants** 
+
+Constants should be capitalized and defined as a constant.
 
 ```js
 const TACOS = 20;
 ```
 
-**Variables** should be defined using camelCase and descriptive.
+**Variables** 
+
+Variables should be defined using camelCase and descriptive.
 
 ```js
 var howManyTacos = 50; // integer
@@ -53,7 +57,9 @@ var person = 'Bob Barker';
 var message = person + ' loves tacos.';
 ```
 
-**Functions and Methods** should be defined using camelCase and descriptive and if at all possible named accordingly to the action that is taking place.
+**Functions/Methods** 
+
+Functions and methods should be defined using camelCase and descriptive and if at all possible named accordingly to the action that is taking place.
 
 ```js
 function helloTaco () 
@@ -76,7 +82,9 @@ function postTacos (id)
 }
 ```
 
-**Objects** should be defined using UpperCamelCase (PascalCase) and descriptive. This is the same if using classes with [Babel](https://babeljs.io/docs/learn-es2015/#classes).
+**Objects** 
+
+Objects should be defined using UpperCamelCase (PascalCase) and descriptive. This is the same if using classes with [Babel](https://babeljs.io/docs/learn-es2015/#classes).
 
 ```js
 TacoService
@@ -99,6 +107,15 @@ TacoService
 
 **Comments and DocBlocks**
 
-"Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live." - John Woods
+_"Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live." - John Woods_
 
-Be nice, document your code. All code **must** be documented using comments for standard JavaScript code and DocBlocks for object methods. 
+All code **must** be documented using comments for standard JavaScript code and DocBlocks for object methods.
+
+```js
+//This is a single line comment.
+
+/**
+ *
+ */
+```
+

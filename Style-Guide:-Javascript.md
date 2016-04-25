@@ -1,4 +1,4 @@
-NOTE: Still under development.
+**NOTE: Still under development.**
 
 This JavaScript Guideline provided acts as a standard for developing web sites and applications. 
 

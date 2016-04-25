@@ -43,7 +43,7 @@ var doYouLikeTacos = true; // boolean
 var whereToGetTacos = 'Taco Bell'; // string
 ```
 
-### Strings
+**Strings**
 
 * Single-quotes (') are preferred to double-quotes (").
 * String concatenation **must** have a space before and after each concatenating operator.

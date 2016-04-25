@@ -4,6 +4,10 @@
 
 This [JavaScript Guideline](https://github.com/SuiteTea/Style-Guides/wiki/Style-Guide:-Javascript) provided acts as a standard for developing web sites and applications. code snippets and resources were taken from the [Mozilla Developer Network JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) section mainly since it is the most complete and updated regularly.
 
+## Formatting
+
+**Indentation**: Code must use 4 spaces for indenting, not tabs. You can usually setup tabbed indentation to use 4 spaces instead of tabs. Here is some help for [PHPStorm](https://www.jetbrains.com/help/phpstorm/2016.1/changing-indentation.html#1)
+
 ## Naming Conventions
 
 **Constants** should be capitalized and defined as a constant
@@ -43,7 +47,7 @@ function postTacos (id)
 }
 ```
 
-**Objects** should be defined using UpperCamelCase (PascalCase) and descriptive. This is the same if using classes with [Babel](https://babeljs.io/docs/learn-es2015/#classes)
+**Objects** should be defined using UpperCamelCase (PascalCase) and descriptive. This is the same if using classes with [Babel](https://babeljs.io/docs/learn-es2015/#classes).
 
 ```js
 TacoService

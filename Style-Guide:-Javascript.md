@@ -17,13 +17,13 @@ Code must use 4 spaces for indentation, not tabs. You can usually setup tabbed i
 
 **Lines**
 
-* Lines ***should*** stick to a maximum length of 80 characters; lines exceeding this maximum should be split into multiple subsequent lines of the same maximum length.
+* Lines **should** stick to a maximum length of 80 characters; lines exceeding this maximum should be split into multiple subsequent lines of the same maximum length.
 * No trailing whitespace at the end of non-blank lines.
 * Blank lines may be added to improve readability and to indicate related blocks of code.
 
 **File Names**
 
-* Standard PHP filenames should be lowercase and use hyphens to separate words`some-awesome-file.js`
+* Standard JavaScript filenames should be lowercase and use hyphens to separate words `fish-tacos.js`
 * JavaScript filenames should match their Object names: `TacoService.js`
 
 ## Naming Conventions

@@ -6,4 +6,16 @@ This [JavaScript Guideline](https://github.com/SuiteTea/Style-Guides/wiki/Style-
 
 ## Naming Conventions
 
-* **Constants** should be capitalized and defined as a constant `const  ALL_CAPS`
+**Constants** should be capitalized and defined as a constant
+
+```js
+const TACOS = 20;
+```
+
+**Variables** should be defined using camelCase and descriptive.
+
+```js
+var howManyTacos = 50;
+var doYouLikeTacos = true;
+var whereToGetTacos = 'Taco Bell';
+```

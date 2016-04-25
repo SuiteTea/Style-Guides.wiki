@@ -115,6 +115,32 @@ All code **must** be documented using comments for standard JavaScript code and 
 //This is a single line comment.
 
 /**
- *
+ * This is a
+ * multi-line code
+ * block.
  */
+
+TacoController
+{
+    /**
+     * Constructor.
+     * 
+     * @constructor
+     * @return void
+     */
+    init ()
+    {
+        var tacos = 1000;
+    },
+
+    /**
+     * Get the total of tacos.
+     * 
+     * @return int
+     */
+    getTacos ()
+    {
+        this.tacos = 1000;
+    }
+}
 ```

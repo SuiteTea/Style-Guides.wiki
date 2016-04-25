@@ -23,8 +23,9 @@ Code must use 4 spaces for indentation, not tabs. You can usually setup tabbed i
 
 **File Names**
 
-* Standard JavaScript filenames should be lowercase and use hyphens to separate words `fish-tacos.js`
-* JavaScript filenames should match their Object names: `TacoService.js`
+JavaScript filenames should match their object names and contain the type of object it is. For instance, if you have a `TacoService` object you would name it such as `TacoService.js`. 
+
+Same would go for controllers, components, directives and filters etc. So, a `TacoController` object would have a file name of `TacoController.js`.
 
 ## Naming Conventions
 

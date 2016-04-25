@@ -53,7 +53,7 @@ var person = 'Bob Barker';
 var message = person + ' loves tacos.';
 ```
 
-**Methods** should be defined using camelCase and descriptive and if at all possible named accordingly to the action that is taking place.
+**Functions and Methods** should be defined using camelCase and descriptive and if at all possible named accordingly to the action that is taking place.
 
 ```js
 function helloTaco () 
@@ -96,3 +96,9 @@ TacoService
     }
 }
 ```
+
+**Comments and DocBlocks**
+
+"Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live." - John Woods
+
+Be nice, document your code. All code **must** be documented using comments for standard JavaScript code and DocBlocks for object methods. 

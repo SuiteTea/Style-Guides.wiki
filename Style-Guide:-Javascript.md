@@ -100,13 +100,13 @@ TacoService
     getTacos ()
     {
         return $.get('tacos', function(data) {
-            console.log('How many tacos have been eaten ' + data.tacos.length);
+            console.log(data);
         });
     },
 
-    postTacos (id)
+    getTaco (id)
     {
-        return $.post('tacos', function(data) {
+        return $.get('tacos/' + id, function(data) {
             console.log(data);
         });
     }
@@ -138,6 +138,8 @@ All code **must** be documented using comments for standard JavaScript code and 
 **Here we have a controller object containing methods commented with DocBlocks.**
 
 ```js
+import TacoService from '../services/TacoService';
+
 TacoController
 {
     /**
@@ -152,13 +154,24 @@ TacoController
     },
 
     /**
-     * Get the total of tacos.
+     * Get all the tacos.
      * 
      * @return int
      */
     getTacos ()
     {
-        this.tacos = 1000;
+        return TacoService.getTacos();
+    },
+
+    /**
+     * Get a single taco.
+     * 
+     * @param {int} id
+     * @return int
+     */
+    getTaco (id)
+    {
+        return TacoService.getTaco(id);
     }
 }
 ```

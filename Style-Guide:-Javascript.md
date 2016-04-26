@@ -4,9 +4,9 @@
 
 This guideline provided acts as a standard for developing web sites and applications with JavaScript.
 
-* [https://github.com/SuiteTea/Style-Guides/wiki/Style-Guide:-Javascript#resourcesreferences](Resources/References)
-* [https://github.com/SuiteTea/Style-Guides/wiki/Style-Guide:-Javascript#formatting](Formatting)
-* [https://github.com/SuiteTea/Style-Guides/wiki/Style-Guide:-Javascript#naming-conventions](Naming Conventions)
+* [Resources/References](https://github.com/SuiteTea/Style-Guides/wiki/Style-Guide:-Javascript#resourcesreferences)
+* [Formatting](https://github.com/SuiteTea/Style-Guides/wiki/Style-Guide:-Javascript#formatting)
+* [Naming Conventions](https://github.com/SuiteTea/Style-Guides/wiki/Style-Guide:-Javascript#naming-conventions)
 * []()
 * []()
 
@@ -122,7 +122,7 @@ TacoService
 }
 ```
 
-### Comments/DocBlocks
+## Comments/DocBlocks
 
 _"Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live." - John Woods_
 
@@ -185,7 +185,7 @@ TacoController
 }
 ```
 
-### Control Structures
+## Control Structures
 
 `if`/`else`/`ternary`/`for`/`while` always have braces and always go on multiple lines.
 

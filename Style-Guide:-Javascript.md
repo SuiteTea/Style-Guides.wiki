@@ -75,16 +75,16 @@ function helloTaco ()
     console.log('Hello Taco');
 }
 
-function getTacos ()
+function getTaco (id)
 {
-    return $.get('tacos', function(data) {
+    return $.get('tacos/' + id, function(data) {
         console.log(data);
     });
 }
 
-function getTaco (id)
+function getTacos ()
 {
-    return $.get('tacos/' + id, function(data) {
+    return $.get('tacos', function(data) {
         console.log(data);
     });
 }
@@ -97,16 +97,16 @@ Objects should be defined using UpperCamelCase (PascalCase) and descriptive. Thi
 ```js
 TacoService
 {
-    getTacos ()
+    getTaco (id)
     {
-        return $.get('tacos', function(data) {
+        return $.get('tacos/' + id, function(data) {
             console.log(data);
         });
     },
 
-    getTaco (id)
+    getTacos ()
     {
-        return $.get('tacos/' + id, function(data) {
+        return $.get('tacos', function(data) {
             console.log(data);
         });
     }
@@ -152,17 +152,7 @@ TacoController
     {
         var tacos = 1000;
     },
-
-    /**
-     * Get all the tacos.
-     * 
-     * @return int
-     */
-    getTacos ()
-    {
-        return TacoService.getTacos();
-    },
-
+    
     /**
      * Get a single taco.
      * 
@@ -172,6 +162,16 @@ TacoController
     getTaco (id)
     {
         return TacoService.getTaco(id);
+    },
+    
+    /**
+     * Get all the tacos.
+     * 
+     * @return int
+     */
+    getTacos ()
+    {
+        return TacoService.getTacos();
     }
 }
 ```

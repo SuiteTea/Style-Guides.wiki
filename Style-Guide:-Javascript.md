@@ -178,3 +178,29 @@ TacoController
     }
 }
 ```
+
+### Control Structures
+
+`if`/`else`/`for`/`while` always have braces and always go on multiple lines.
+
+```js
+if (condition) {
+    // expressions
+}
+ 
+while (condition) {
+    // expressions
+}
+ 
+for (var i = 0; i < 100; i++) {
+    // expressions
+}
+ 
+if (condition) {
+    // expressions
+} else if (condition) {
+    // expressions
+} else {
+    // expressions
+}
+```

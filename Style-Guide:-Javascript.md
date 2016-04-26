@@ -2,7 +2,7 @@
 
 # JavaScript All The Things...
 
-This [JavaScript Guideline](https://github.com/SuiteTea/Style-Guides/wiki/Style-Guide:-Javascript) provided acts as a standard for developing web sites and applications.
+This guideline provided acts as a standard for developing web sites and applications with JavaScript.
 
 # Resources/References
 

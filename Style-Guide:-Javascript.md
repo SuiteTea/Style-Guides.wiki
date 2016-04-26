@@ -78,13 +78,13 @@ function helloTaco ()
 function getTacos ()
 {
     return $.get('tacos', function(data) {
-        console.log('How many tacos have been eaten ' + data.tacos.length);
+        console.log(data);
     });
 }
 
-function postTacos (id)
+function getTaco (id)
 {
-    return $.post('tacos', function(data) {
+    return $.get('tacos/' + id, function(data) {
         console.log(data);
     });
 }

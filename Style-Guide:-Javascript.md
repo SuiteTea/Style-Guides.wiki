@@ -7,8 +7,8 @@ This guideline provided acts as a standard for developing web sites and applicat
 * [Resources/References](https://github.com/SuiteTea/Style-Guides/wiki/Style-Guide:-Javascript#resourcesreferences)
 * [Formatting](https://github.com/SuiteTea/Style-Guides/wiki/Style-Guide:-Javascript#formatting)
 * [Naming Conventions](https://github.com/SuiteTea/Style-Guides/wiki/Style-Guide:-Javascript#naming-conventions)
-* []()
-* []()
+* [Comments/DocBlocks](https://github.com/SuiteTea/Style-Guides/wiki/Style-Guide:-Javascript#commentsdocblocks)
+* [Control Structures](https://github.com/SuiteTea/Style-Guides/wiki/Style-Guide:-Javascript#control-structures)
 
 ## Resources/References
 

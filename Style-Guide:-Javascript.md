@@ -211,15 +211,21 @@ TacoController
 
 `if`/`else if`/`else`/`ternary`/`for`/`while` always have braces and always go on multiple lines.
 
+**Define a set of tacos.**
+
 ```js
 var tacos = 1000;
 ```
+
+**Run an if check on the total of tacos.**
 
 ```js
 if (tacos > 0) {
     console.log('Eat those tacos.');
 }
 ```
+
+**Run an if/else if/else check on the total of tacos.**
 
 ```js
 if (tacos == 0) {
@@ -231,15 +237,21 @@ if (tacos == 0) {
 }
 ```
 
+**Define a variable using a ternary condition.**
+
 ```js
 var eat = tacos > 10 ? 'Yippie!' : 'Lame!';
 ```
+
+**Loop though all tacos.**
 
 ```js
 for (var i = 0; i < tacos; i++) {
     console.log('Eating taco :' + i);
 }
 ```
+
+**Run a conditional while loop through all tacos.**
 
 ```js
 while (tacos > 0) {

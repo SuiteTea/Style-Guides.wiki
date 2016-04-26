@@ -74,7 +74,7 @@ var tacoJoints = [
 ];
 
 // object
-var tacoSauce = {
+var tacoSauceLevels = {
     one: 'Mild',
     two: 'Medium',
     three: 'Hot',

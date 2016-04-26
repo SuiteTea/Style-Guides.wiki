@@ -56,15 +56,25 @@ const TACOS = 20;
 Variables should be defined using camelCase and descriptive.
 
 ```js
-var howManyTacos = 50; // integer
-var doYouLikeTacos = true; // boolean
-var whereToGetTacos = 'Taco Bell'; // string
+// integer
+var howManyTacos = 50;
+
+// boolean
+var doYouLikeTacos = true;
+
+// string
+var whereToGetTacos = 'Taco Bell';
+
+// array
 var tacoJoints = [
-    'https://www.tacobell.com', 
-    'http://www.tacoinabag.com',
-    'https://tacopocalypse.com',
-    'https://www.facebook.com/Automatic-Taco-333301973547754'
+    'Taco Bell', 
+    'Taco in a Bag',
+    'Tacopocalypse',
+    'Automatic Taco'
 ];
+
+// object
+var 
 ```
 
 ### Strings

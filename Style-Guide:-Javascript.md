@@ -187,7 +187,7 @@ TacoController
 
 ## Control Structures
 
-`if`/`else`/`ternary`/`for`/`while` always have braces and always go on multiple lines.
+`if`/`else if`/`else`/`ternary`/`for`/`while` always have braces and always go on multiple lines.
 
 ```js
 var tacos = 1000;

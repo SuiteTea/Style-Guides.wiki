@@ -60,10 +60,10 @@ var howManyTacos = 50; // integer
 var doYouLikeTacos = true; // boolean
 var whereToGetTacos = 'Taco Bell'; // string
 var tacoJoints = [
-    '[Taco Bell](https://www.tacobell.com/)', 
-    '[Taco In A Bag](http://www.tacoinabag.com/)',
-    '[Tacopocalypse](https://tacopocalypse.com/)',
-    '[Automatic Taco](https://www.facebook.com/Automatic-Taco-333301973547754/)'
+    'https://www.tacobell.com', 
+    'http://www.tacoinabag.com',
+    'https://tacopocalypse.com',
+    'https://www.facebook.com/Automatic-Taco-333301973547754'
 ];
 ```
 

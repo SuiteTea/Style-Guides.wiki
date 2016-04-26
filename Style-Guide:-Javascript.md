@@ -213,11 +213,15 @@ TacoController
 
 ```js
 var tacos = 1000;
+```
 
+```js
 if (tacos > 0) {
     console.log('Eat those tacos.');
 }
+```
 
+```js
 if (tacos == 0) {
     console.log('No more tacos. Sad Panda!');
 } else if (tacos == 10) {
@@ -225,13 +229,19 @@ if (tacos == 0) {
 } else {
     console.log('That\'s a lot of tacos to eat.');
 }
+```
 
+```js
 var eat = tacos > 10 ? 'Yippie!' : 'Lame!';
+```
 
+```js
 for (var i = 0; i < tacos; i++) {
     console.log('Eating taco :' + i);
 }
+```
 
+```js
 while (tacos > 0) {
     console.log('Eat those tacos.');
 }

@@ -1,5 +1,3 @@
-**NOTE: Still under development.**
-
 # JavaScript All The Things...
 
 This guideline provided acts as a standard for developing web sites and applications with JavaScript.

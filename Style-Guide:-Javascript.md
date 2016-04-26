@@ -74,7 +74,13 @@ var tacoJoints = [
 ];
 
 // object
-var 
+var tacoSauce = {
+    one: 'Mild',
+    two: 'Medium',
+    three: 'Hot',
+    four: 'Dang',
+    five: 'WTF!',
+};
 ```
 
 ### Strings

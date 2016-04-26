@@ -59,6 +59,12 @@ Variables should be defined using camelCase and descriptive.
 var howManyTacos = 50; // integer
 var doYouLikeTacos = true; // boolean
 var whereToGetTacos = 'Taco Bell'; // string
+var tacoJoints = [
+    '[Taco Bell](https://www.tacobell.com/)', 
+    '[Taco In A Bag](http://www.tacoinabag.com/)',
+    '[Tacopocalypse](https://tacopocalypse.com/)',
+    '[Automatic Taco](https://www.facebook.com/Automatic-Taco-333301973547754/)'
+];
 ```
 
 ### Strings
@@ -131,7 +137,7 @@ All code **must** be documented using comments for standard JavaScript code and 
 **This is a single line comment.**
 
 ```js
-//Let's taco bout it.
+// Let's taco bout it.
 ```
 
 **This is a multi-line comment block.**

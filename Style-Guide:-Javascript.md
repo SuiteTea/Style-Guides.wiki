@@ -4,7 +4,13 @@
 
 This guideline provided acts as a standard for developing web sites and applications with JavaScript.
 
-# Resources/References
+* [https://github.com/SuiteTea/Style-Guides/wiki/Style-Guide:-Javascript#resourcesreferences](Resources/References)
+* [https://github.com/SuiteTea/Style-Guides/wiki/Style-Guide:-Javascript#formatting](Formatting)
+* [https://github.com/SuiteTea/Style-Guides/wiki/Style-Guide:-Javascript#naming-conventions](Naming Conventions)
+* []()
+* []()
+
+## Resources/References
 
 Below is a list of resources and references that were used in order to put together these guidelines.
 

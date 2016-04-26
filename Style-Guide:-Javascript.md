@@ -203,9 +203,9 @@ if (tacos == 0) {
 } else if (tacos == 10) {
     console.log('Eat those 10 tacos.');
 } else {
-    console.log('That's a lot of tacos to eat.');
+    console.log('That\'s a lot of tacos to eat.');
 }
 
-var eat = tacos > 10 ? 'Yippie!' : "Lame!";
+var eat = tacos > 10 ? 'Yippie!' : 'Lame!';
 ```
 

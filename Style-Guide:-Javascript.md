@@ -184,23 +184,28 @@ TacoController
 `if`/`else`/`for`/`while` always have braces and always go on multiple lines.
 
 ```js
-if (condition) {
-    // expressions
+var tacos = 1000;
+
+if (tacos > 0) {
+    console.log('Eat those tacos.');
 }
  
-while (condition) {
-    // expressions
+while (tacos > 0) {
+    console.log('Eat those tacos.');
 }
  
-for (var i = 0; i < 100; i++) {
-    // expressions
+for (var i = 0; i < tacos; i++) {
+    console.log('Eating taco :' + i);
 }
  
-if (condition) {
-    // expressions
-} else if (condition) {
-    // expressions
+if (tacos == 0) {
+    console.log('No more tacos. Sad Panda!');
+} else if (tacos == 10) {
+    console.log('Eat those 10 tacos.');
 } else {
-    // expressions
+    console.log('That's a lot of tacos to eat.');
 }
+
+var eat = tacos > 10 ? 'Yippie!' : "Lame!";
 ```
+

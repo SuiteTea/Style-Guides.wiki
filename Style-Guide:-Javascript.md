@@ -181,7 +181,7 @@ TacoController
 
 ### Control Structures
 
-`if`/`else`/`for`/`while` always have braces and always go on multiple lines.
+`if`/`else`/`ternary`/`for`/`while` always have braces and always go on multiple lines.
 
 ```js
 var tacos = 1000;
@@ -189,15 +189,7 @@ var tacos = 1000;
 if (tacos > 0) {
     console.log('Eat those tacos.');
 }
- 
-while (tacos > 0) {
-    console.log('Eat those tacos.');
-}
- 
-for (var i = 0; i < tacos; i++) {
-    console.log('Eating taco :' + i);
-}
- 
+
 if (tacos == 0) {
     console.log('No more tacos. Sad Panda!');
 } else if (tacos == 10) {
@@ -207,5 +199,13 @@ if (tacos == 0) {
 }
 
 var eat = tacos > 10 ? 'Yippie!' : 'Lame!';
+
+for (var i = 0; i < tacos; i++) {
+    console.log('Eating taco :' + i);
+}
+
+while (tacos > 0) {
+    console.log('Eat those tacos.');
+}
 ```
 

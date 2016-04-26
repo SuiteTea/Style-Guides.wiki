@@ -10,6 +10,7 @@ Below is a list of resources and references that were used in order to put toget
 
 * [Mozilla Developer Network JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 * [JSDoc](http://usejsdoc.org)
+* [Vue.js](http://vuejs.org)
 
 ## Formatting
 
@@ -118,15 +119,25 @@ _"Always code as if the guy who ends up maintaining your code will be a violent 
 
 All code **must** be documented using comments for standard JavaScript code and DocBlocks for object methods.
 
+**This is a single line comment.**
+
 ```js
-//This is a single line comment.
+//Let's taco bout it.
+```
 
+**This is a multi-line comment block.**
+
+```js
 /**
- * This is a
- * multi-line code
- * block.
+ * Tacos!
+ * More Tacos!
+ * Even More Tacos!
  */
+```
 
+**Here we have a controller object containing methods commented with DocBlocks.**
+
+```js
 TacoController
 {
     /**

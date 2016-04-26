@@ -95,6 +95,9 @@ function getTacos ()
 Objects should be defined using UpperCamelCase (PascalCase) and descriptive. This is the same if using classes with [Babel](https://babeljs.io/docs/learn-es2015/#classes).
 
 ```js
+import $ from '../libs/jquery';
+import jQuery from '../libs/jquery';
+
 TacoService
 {
     getTaco (id)
